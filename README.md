@@ -1,20 +1,26 @@
 <div align="center">
   <h1>Olá, eu sou Patrick 👋</h1>
-  <p> Explorando <b>Business Intelligence (BI)</b>, análise de dados e resolução de problemas com código.</p>
+  <p> Conectando <strong>Inteligência Artificial</strong>, <strong>Data Analytics</strong> e <strong>Business Intelligence</strong> para resolver problemas de negócio..</p>
   
  </div>
 
 ---
 
-- 📊 Transformando dados brutos em **dashboards claros**, KPIs e respostas para o negócio
-- 🗄️ Praticando **SQL**, **modelagem de dados** e organização de bases para análise
-- 🧪 Documentando projetos e desafios práticos e estudos de caso por aqui.
+- 🤖 Desenvolvendo aplicações com **LLMs, LangChain e Machine Learning** aplicadas à análise de dados.
+- 📊 Criando **dashboards em Power BI** e métricas orientadas à tomada de decisão.
+- 🗄️ Desenvolvendo soluções em **Python e modelagem de dados** para extração, limpeza e estruturação de bases.
 
 ---
 
 ### 🛠️ O que estou estudando e usando
 
 <p>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/IA-6A1B9A?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-0288D1?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/LLM-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="LLM" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
@@ -24,10 +30,4 @@
 </p>
 
 ---
-### 📚 Projetos & Estudos em Destaque
 
-| Repositório | Foco do Estudo / Entrega | Ferramentas |
-| :--- | :--- | :--- |
-| **[Treinando uma IA de aprendizagem](https://github.com/pejota2027/DIO-treinando-uma-IA-de-aprendizagem)** | Programação, dados e inteligência artificial de forma aplicada. | `NotebookLLM`, `Github`, `Prompt Engineer` |
-
----
