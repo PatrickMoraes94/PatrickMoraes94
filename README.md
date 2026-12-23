@@ -1,26 +1,19 @@
 <div align="center">
   <h1>Olá, eu sou Patrick 👋</h1>
-  <p> Conectando <strong>Inteligência Artificial</strong>, <strong>Data Analytics</strong> e <strong>Business Intelligence</strong> para resolver problemas de negócio..</p>
-  
- </div>
+  <p>Onde os dados ganham ritmo: <strong>Data Analytics</strong>, <strong>Business Intelligence</strong> e <strong>gestão de operações</strong> trabalhando no mesmo compasso.</p>
+</div>
 
 ---
 
-- 🤖 Desenvolvendo aplicações com **LLMs, LangChain e Machine Learning** aplicadas à análise de dados.
-- 📊 Criando **dashboards em Power BI** e métricas orientadas à tomada de decisão.
-- 🗄️ Desenvolvendo soluções em **Python e modelagem de dados** para extração, limpeza e estruturação de bases.
+- 📊 **Painéis que puxam conversa:** dashboards em Power BI, KPIs claros e rituais de acompanhamento que tiram a operação do improviso.
+- 🗄️ **Bastidor sólido:** modelagem de dados, SQL e Python para transformar bases ruidosas em indicadores confiáveis.
+- 📈 **Resposta rápida de mesa:** análises objetivas para liderança e rotina diária, sem enrolação.
 
 ---
 
-### 🛠️ O que estou estudando e usando
+### 🛠️ Stack & Ferramentas
 
 <p>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
-  <img src="https://img.shields.io/badge/IA-6A1B9A?style=for-the-badge&logo=googlegemini&logoColor=white" alt="IA" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-0288D1?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Deep%20Learning-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/LLM-10A37F?style=for-the-badge&logo=openai&logoColor=white" alt="LLM" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
